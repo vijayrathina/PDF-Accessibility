@@ -1,0 +1,175 @@
+AI Request - Chunk 1
+Timestamp: 2026-02-04T12:14:00.265390
+================================================================================
+
+You are a PDF content classifier. Analyze the following text blocks and classify each as either "title" or "body".
+
+Rules:
+- Only classify the main document title as "title" (typically the largest, topmost text)
+- All other text should be classified as "body"
+- Consider font size, position, and formatting hints
+
+Statistics:
+- Average font size: 12.24
+- Max font size: 28.02
+
+Blocks to classify:
+
+Block ID: b1
+Page: 1
+Text: Accessible PDF Demo Document...
+Font Size: 28.02
+Position: Top of page: True, Large font: True, Bold: False
+Candidate: title_candidate
+
+Block ID: b2
+Page: 1
+Text: This document has been created to demo tagging lists, artifacts, tables, links, and images, and is not meant to address all the requirements needed for a PDF to be compliant with WCAG 2.1 or ISO 14289...
+Font Size: 12.0
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b3
+Page: 1
+Text: Lists When crea Ɵng lists, the list style in Word should be used. Below is a sample simple list....
+Font Size: 13.01
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b4
+Page: 1
+Text: Simple List List of Canadian Provinces by Popula Ɵon (2014)...
+Font Size: 12.34
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b5
+Page: 1
+Text: 1. Ontario...
+Font Size: 10.8
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b6
+Page: 1
+Text: 2. Quebec...
+Font Size: 10.8
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b7
+Page: 1
+Text: 3. Bri Ɵsh Columbia...
+Font Size: 11.2
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b8
+Page: 1
+Text: 4. Alberta...
+Font Size: 10.8
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b9
+Page: 1
+Text: 5. Manitoba...
+Font Size: 10.8
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b10
+Page: 1
+Text: 6. Saskatchewan...
+Font Size: 10.8
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b11
+Page: 1
+Text: 7. Nova Sco Ɵa...
+Font Size: 11.2
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b12
+Page: 1
+Text: 8. New Brunswick...
+Font Size: 10.8
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b13
+Page: 1
+Text: 9. Newfoundland and Labrador Prince...
+Font Size: 10.8
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b14
+Page: 1
+Text: Complex List For our purposes a complex list is one with sub-bullets or items. This example also includes mul Ɵple paragraphs within a single bullet. The tag tree will be much deeper for this type of ...
+Font Size: 12.13
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b15
+Page: 1
+Text: • Adobe Acrobat is a so Ōware family dedicated to Adobe's Portable Document Format (PDF). There are two releases of Adobe Acrobat that support the creaƟon of PDF ﬁles:...
+Font Size: 12.14
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b16
+Page: 1
+Text: o Acrobat Pro DC Classic release o Acrobat Pro DC Con Ɵnuous Adobe Reader is an applica Ɵon that allows the reading of PDF ﬁles. • Adobe A Ōer Eﬀects is a digital moƟon graphics and composiƟng soŌware...
+Font Size: 11.96
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b17
+Page: 1
+Text: o Adobe Flash Builder, formerly Adobe Flex Builder, is an integrated development environment (IDE) built on the Eclipse pla ƞorm meant for developing rich Internet applicaƟons (RIAs) and cross -pla ƞo...
+Font Size: 11.89
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b18
+Page: 2
+Text: Its primary purpose is to link the parts of the Crea Ɵve Suite together using a format similar to the ﬁle browser found in previous versions of Adobe Photoshop. • Adobe Photoshop is a raster-graphics ...
+Font Size: 12.08
+Position: Top of page: True, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b19
+Page: 2
+Text: o Adobe Photoshop Lightroom is a photo processor and image organizer. • Adobe Premiere Pro is a real- Ɵme, Ɵmeline -based video edi Ɵng soŌware applicaƟon. Its related applica Ɵons are:...
+Font Size: 11.95
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b20
+Page: 2
+Text: o Adobe Media Encoder, a tool to output video ﬁles. o Adobe Prelude, a tool for impor Ɵng (ingesƟng), reviewing, and logging tapeless media. o Adobe SpeedGrade, a tool for performing color correc Ɵons...
+Font Size: 11.69
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+
+Respond with a JSON object in this exact format:
+{
+  "classified_blocks": [
+    {
+      "block_id": "b1",
+      "tag": "title",
+      "confidence": 0.95
+    },
+    {
+      "block_id": "b2",
+      "tag": "body",
+      "confidence": 0.92
+    }
+  ]
+}
+
+Only use "title" or "body" as tags. Confidence should be between 0.0 and 1.0.

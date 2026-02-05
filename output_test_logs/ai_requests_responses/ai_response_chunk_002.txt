@@ -1,0 +1,65 @@
+AI Response - Chunk 2
+Timestamp: 2026-02-04T11:36:15.299943
+================================================================================
+
+[CACHED] ```json
+{
+  "classified_blocks": [
+    {
+      "block_id": "b21",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b22",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b25",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b26",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b27",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b28",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b29",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b30",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b35",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b36",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b37",
+      "tag": "body",
+      "confidence": 0.98
+    }
+  ]
+}
+```

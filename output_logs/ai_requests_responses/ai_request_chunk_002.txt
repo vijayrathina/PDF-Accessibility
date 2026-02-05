@@ -1,0 +1,112 @@
+AI Request - Chunk 2
+Timestamp: 2026-02-04T15:20:49.025574
+================================================================================
+
+You are a PDF content classifier. Analyze the following text blocks and classify each as either "title" or "body".
+
+Rules:
+- Only classify the main document title as "title" (typically the largest, topmost text)
+- All other text should be classified as "body"
+- Consider font size, position, and formatting hints
+
+Statistics:
+- Average font size: 12.24
+- Max font size: 28.02
+
+Blocks to classify:
+
+Block ID: b21
+Page: 2
+Text: Ar Ɵfacts According to the PDF/UA ISO standard, content that does not represent meaningful content, or appears as a background, shall be tagged as an ar Ɵfact. Examples of such content include decoraƟ...
+Font Size: 12.37
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b22
+Page: 2
+Text: Figure 1: My dog with his goofy grin...
+Font Size: 12.0
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b25
+Page: 3
+Text: Figure 2: A new neighbor comes to visit...
+Font Size: 12.0
+Position: Top of page: True, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b26
+Page: 3
+Text: Tables It is possible when authoring tables in Word to indicate the column and row headers for simple tables. Depending upon the method of conversion the correct <TH> tag (table header) may be generat...
+Font Size: 12.67
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b27
+Page: 3
+Text: Simple Table Vehicles Sold by Model and Color...
+Font Size: 12.51
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b28
+Page: 3
+Text: Color SUVs Sedans Trucks Ruby Red 4 4 5 Midnight Black 7 5 5 Triple Yellow 3 5 7 Complex Table Sales Results for 2015...
+Font Size: 12.06
+Position: Top of page: False, Large font: False, Bold: True
+Candidate: body_candidate
+
+Block ID: b29
+Page: 3
+Text: Salesperson 1 st Quarter 2015 2 nd Quarter 2015 3 rd Quarter 2015 4 th Quarter 2015 Annual...
+Font Size: 10.21
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b30
+Page: 3
+Text: Total Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec Susan 135 250 235 200 250 235 245 175 225 250 175 125 2500 Bill 175 275 250 225 235 210 200 150 200 275 250 175 2620 Jeﬀ 100 150 175 200 225 250 2...
+Font Size: 12.0
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b35
+Page: 4
+Text: Links There are three ways in which links are indicated within a document. Using the full URL, using an abbreviated URL, and embedding the link the text of the document (preferred). Each approach pres...
+Font Size: 12.32
+Position: Top of page: True, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b36
+Page: 4
+Text: Figure 1: Link tagged in the order of <Link> tag, link text, and Link - OBJR tag...
+Font Size: 12.0
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+Block ID: b37
+Page: 4
+Text: Figure 2:: Link tagged in the order of <Link> tag, Link - OBJR tag, and link text...
+Font Size: 12.0
+Position: Top of page: False, Large font: False, Bold: False
+Candidate: body_candidate
+
+
+Respond with a JSON object in this exact format:
+{
+  "classified_blocks": [
+    {
+      "block_id": "b1",
+      "tag": "title",
+      "confidence": 0.95
+    },
+    {
+      "block_id": "b2",
+      "tag": "body",
+      "confidence": 0.92
+    }
+  ]
+}
+
+Only use "title" or "body" as tags. Confidence should be between 0.0 and 1.0.

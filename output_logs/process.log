@@ -1,0 +1,338 @@
+2026-02-04 10:33:57,511 - INFO - Log folder created: output_logs
+2026-02-04 10:33:58,023 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 10:33:58,023 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 10:33:58,024 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 10:33:58,025 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 10:33:58,026 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 10:33:58,027 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 10:33:58,028 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 10:33:58,031 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 10:33:58,032 - INFO - Saved image: input_page4_b38.png
+2026-02-04 10:33:58,033 - INFO - Saved image: input_page4_b39.png
+2026-02-04 10:33:58,033 - INFO - Saved 8 images out of 8 total
+2026-02-04 10:33:58,035 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 10:34:07,404 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 10:34:07,406 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 10:34:16,799 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 10:34:16,799 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 10:42:56,043 - INFO - Log folder created: output_logs
+2026-02-04 10:42:56,408 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 10:42:56,408 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 10:42:56,408 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 10:42:56,410 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 10:42:56,412 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 10:42:56,414 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 10:42:56,415 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 10:42:56,416 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 10:42:56,417 - INFO - Saved image: input_page4_b38.png
+2026-02-04 10:42:56,418 - INFO - Saved image: input_page4_b39.png
+2026-02-04 10:42:56,418 - INFO - Saved 8 images out of 8 total
+2026-02-04 10:42:56,419 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 10:43:04,138 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 10:43:04,138 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 10:43:13,536 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 10:43:13,538 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 10:48:20,315 - INFO - Log folder created: output_logs
+2026-02-04 10:48:21,026 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 10:48:21,028 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 10:48:21,028 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 10:48:21,028 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 10:48:21,028 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 10:48:21,028 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 10:48:21,031 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 10:48:21,032 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 10:48:21,033 - INFO - Saved image: input_page4_b38.png
+2026-02-04 10:48:21,033 - INFO - Saved image: input_page4_b39.png
+2026-02-04 10:48:21,033 - INFO - Saved 8 images out of 8 total
+2026-02-04 10:48:21,035 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 10:48:34,639 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 10:48:34,639 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 10:48:43,494 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 10:48:43,496 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 10:49:52,173 - INFO - Log folder created: output_logs
+2026-02-04 10:49:52,548 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 10:49:52,548 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 10:49:52,549 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 10:49:52,550 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 10:49:52,550 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 10:49:52,551 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 10:49:52,551 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 10:49:52,552 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 10:49:52,553 - INFO - Saved image: input_page4_b38.png
+2026-02-04 10:49:52,553 - INFO - Saved image: input_page4_b39.png
+2026-02-04 10:49:52,554 - INFO - Saved 8 images out of 8 total
+2026-02-04 10:49:52,555 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 10:50:01,788 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 10:50:01,788 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 10:50:10,341 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 10:50:10,351 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 10:55:35,311 - INFO - Log folder created: output_logs
+2026-02-04 10:55:35,648 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 10:55:35,648 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 10:55:35,649 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 10:55:35,650 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 10:55:35,651 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 10:55:35,652 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 10:55:35,652 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 10:55:35,653 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 10:55:35,654 - INFO - Saved image: input_page4_b38.png
+2026-02-04 10:55:35,655 - INFO - Saved image: input_page4_b39.png
+2026-02-04 10:55:35,655 - INFO - Saved 8 images out of 8 total
+2026-02-04 10:55:35,656 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 10:55:50,818 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 10:55:50,818 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 10:56:01,465 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 10:56:01,465 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 10:56:56,365 - INFO - Log folder created: output_logs
+2026-02-04 10:56:56,723 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 10:56:56,725 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 10:56:56,731 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 10:56:56,732 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 10:56:56,733 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 10:56:56,734 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 10:56:56,738 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 10:56:56,746 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 10:56:56,748 - INFO - Saved image: input_page4_b38.png
+2026-02-04 10:56:56,748 - INFO - Saved image: input_page4_b39.png
+2026-02-04 10:56:56,749 - INFO - Saved 8 images out of 8 total
+2026-02-04 10:56:56,750 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 10:57:12,718 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 10:57:12,718 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 10:57:19,555 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 10:57:19,563 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 10:59:51,496 - INFO - Log folder created: output_logs
+2026-02-04 10:59:51,846 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 10:59:51,846 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 10:59:51,847 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 10:59:51,848 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 10:59:51,849 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 10:59:51,850 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 10:59:51,851 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 10:59:51,852 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 10:59:51,852 - INFO - Saved image: input_page4_b38.png
+2026-02-04 10:59:51,853 - INFO - Saved image: input_page4_b39.png
+2026-02-04 10:59:51,853 - INFO - Saved 8 images out of 8 total
+2026-02-04 10:59:51,855 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 11:00:07,820 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 11:00:07,821 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 11:00:16,705 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 11:00:16,709 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 11:03:08,307 - INFO - Log folder created: output_logs
+2026-02-04 11:03:08,677 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 11:03:08,677 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 11:03:08,678 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 11:03:08,679 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 11:03:08,679 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 11:03:08,680 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 11:03:08,681 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 11:03:08,682 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 11:03:08,683 - INFO - Saved image: input_page4_b38.png
+2026-02-04 11:03:08,683 - INFO - Saved image: input_page4_b39.png
+2026-02-04 11:03:08,684 - INFO - Saved 8 images out of 8 total
+2026-02-04 11:03:08,685 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 11:03:17,282 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 11:03:17,282 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 11:03:26,203 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 11:03:26,203 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 11:08:02,912 - INFO - Log folder created: output_logs
+2026-02-04 11:08:03,302 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 11:08:03,302 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 11:08:03,302 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 11:08:03,315 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 11:08:03,317 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 11:08:03,319 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 11:08:03,320 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 11:08:03,320 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 11:08:03,321 - INFO - Saved image: input_page4_b38.png
+2026-02-04 11:08:03,322 - INFO - Saved image: input_page4_b39.png
+2026-02-04 11:08:03,322 - INFO - Saved 8 images out of 8 total
+2026-02-04 11:08:03,324 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 11:08:04,000 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 11:08:04,000 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 11:08:04,334 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 11:08:04,334 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 11:08:22,168 - INFO - Log folder created: output_logs
+2026-02-04 11:08:22,481 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 11:08:22,481 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 11:08:22,482 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 11:08:22,482 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 11:08:22,483 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 11:08:22,484 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 11:08:22,484 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 11:08:22,485 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 11:08:22,486 - INFO - Saved image: input_page4_b38.png
+2026-02-04 11:08:22,486 - INFO - Saved image: input_page4_b39.png
+2026-02-04 11:08:22,487 - INFO - Saved 8 images out of 8 total
+2026-02-04 11:08:22,488 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 11:08:23,141 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 11:08:23,141 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 11:08:23,500 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 11:08:23,500 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 11:23:16,461 - INFO - Log folder created: output_logs
+2026-02-04 11:23:17,270 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 11:23:17,270 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 11:23:17,276 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 11:23:17,276 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 11:23:17,278 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 11:23:17,278 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 11:23:17,280 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 11:23:17,280 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 11:23:17,280 - INFO - Saved image: input_page4_b38.png
+2026-02-04 11:23:17,282 - INFO - Saved image: input_page4_b39.png
+2026-02-04 11:23:17,282 - INFO - Saved 8 images out of 8 total
+2026-02-04 11:23:17,282 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 11:23:18,127 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 11:23:18,498 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 11:24:40,711 - INFO - Log folder created: output_logs
+2026-02-04 11:24:41,232 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 11:24:41,233 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 11:24:41,233 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 11:24:41,234 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 11:24:41,235 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 11:24:41,235 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 11:24:41,235 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 11:24:41,236 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 11:24:41,237 - INFO - Saved image: input_page4_b38.png
+2026-02-04 11:24:41,237 - INFO - Saved image: input_page4_b39.png
+2026-02-04 11:24:41,237 - INFO - Saved 8 images out of 8 total
+2026-02-04 11:24:41,239 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 11:24:50,613 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 11:24:50,623 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 11:24:58,529 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 11:24:58,530 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 11:25:23,079 - INFO - Log folder created: output_logs
+2026-02-04 11:25:23,141 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 11:25:23,141 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 11:25:23,142 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 11:25:23,143 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 11:25:23,144 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 11:25:23,145 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 11:25:23,145 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 11:25:23,146 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 11:25:23,147 - INFO - Saved image: input_page4_b38.png
+2026-02-04 11:25:23,148 - INFO - Saved image: input_page4_b39.png
+2026-02-04 11:25:23,148 - INFO - Saved 8 images out of 8 total
+2026-02-04 11:25:23,149 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 11:25:23,164 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 11:25:23,165 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 11:25:23,178 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 11:25:23,179 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 11:26:20,121 - INFO - Log folder created: output_logs
+2026-02-04 11:26:20,190 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 11:26:20,190 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 11:26:20,191 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 11:26:20,192 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 11:26:20,193 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 11:26:20,193 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 11:26:20,194 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 11:26:20,195 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 11:26:20,195 - INFO - Saved image: input_page4_b38.png
+2026-02-04 11:26:20,196 - INFO - Saved image: input_page4_b39.png
+2026-02-04 11:26:20,196 - INFO - Saved 8 images out of 8 total
+2026-02-04 11:26:20,197 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 11:26:20,199 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 11:26:20,200 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 11:26:20,201 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 11:26:20,202 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 11:30:01,251 - INFO - Log folder created: output_logs
+2026-02-04 11:30:01,330 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 11:30:01,330 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 11:30:01,330 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 11:30:01,330 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 11:30:01,330 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 11:30:01,337 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 11:30:01,339 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 11:30:01,339 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 11:30:01,341 - INFO - Saved image: input_page4_b38.png
+2026-02-04 11:30:01,341 - INFO - Saved image: input_page4_b39.png
+2026-02-04 11:30:01,342 - INFO - Saved 8 images out of 8 total
+2026-02-04 11:30:01,343 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 11:30:01,344 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 11:30:01,345 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 11:30:01,345 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 11:30:01,347 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 11:30:51,155 - INFO - Log folder created: output_logs
+2026-02-04 11:30:51,223 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 11:30:51,223 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 11:30:51,223 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 11:30:51,223 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 11:30:51,223 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 11:30:51,223 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 11:30:51,223 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 11:30:51,228 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 11:30:51,229 - INFO - Saved image: input_page4_b38.png
+2026-02-04 11:30:51,229 - INFO - Saved image: input_page4_b39.png
+2026-02-04 11:30:51,230 - INFO - Saved 8 images out of 8 total
+2026-02-04 11:30:51,231 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 11:30:51,231 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 11:30:51,232 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 11:30:51,232 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 11:30:51,235 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 11:31:09,020 - INFO - Log folder created: output_logs
+2026-02-04 11:31:09,090 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 11:31:09,090 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 11:31:09,090 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 11:31:09,090 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 11:31:09,090 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 11:31:09,090 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 11:31:09,090 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 11:31:09,090 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 11:31:09,090 - INFO - Saved image: input_page4_b38.png
+2026-02-04 11:31:09,090 - INFO - Saved image: input_page4_b39.png
+2026-02-04 11:31:09,090 - INFO - Saved 8 images out of 8 total
+2026-02-04 11:31:09,101 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 11:31:09,103 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 11:31:09,105 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 11:31:09,106 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 11:31:09,107 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 11:32:48,435 - INFO - Log folder created: output_logs
+2026-02-04 11:32:48,496 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 11:32:48,496 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 11:32:48,496 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 11:32:48,496 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 11:32:48,496 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 11:32:48,496 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 11:32:48,501 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 11:32:48,503 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 11:32:48,504 - INFO - Saved image: input_page4_b38.png
+2026-02-04 11:32:48,505 - INFO - Saved image: input_page4_b39.png
+2026-02-04 11:32:48,505 - INFO - Saved 8 images out of 8 total
+2026-02-04 11:32:48,506 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 11:32:48,507 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 11:32:48,508 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 11:32:48,509 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 11:32:48,510 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 15:06:43,416 - INFO - Log folder created: output_logs
+2026-02-04 15:06:43,477 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 15:06:43,477 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 15:06:43,478 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 15:06:43,479 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 15:06:43,479 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 15:06:43,480 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 15:06:43,480 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 15:06:43,481 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 15:06:43,481 - INFO - Saved image: input_page4_b38.png
+2026-02-04 15:06:43,482 - INFO - Saved image: input_page4_b39.png
+2026-02-04 15:06:43,482 - INFO - Saved 8 images out of 8 total
+2026-02-04 15:06:43,482 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 15:06:43,483 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 15:06:43,484 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 15:06:43,485 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 15:06:43,486 - INFO - Saved AI summary: ai_summary.json
+2026-02-04 15:20:48,955 - INFO - Log folder created: output_logs
+2026-02-04 15:20:49,013 - INFO - Saved extracted text: output_logs\extracted_text\input_extracted_text.txt
+2026-02-04 15:20:49,013 - INFO - Saved text blocks JSON: output_logs\extracted_text\input_text_blocks.json
+2026-02-04 15:20:49,014 - INFO - Saved image: input_page2_b23.jpg
+2026-02-04 15:20:49,015 - INFO - Saved image: input_page2_b24.jpg
+2026-02-04 15:20:49,017 - INFO - Saved image: input_page3_b31.jpg
+2026-02-04 15:20:49,018 - INFO - Saved image: input_page3_b32.jpg
+2026-02-04 15:20:49,019 - INFO - Saved image: input_page3_b33.jpg
+2026-02-04 15:20:49,020 - INFO - Saved image: input_page3_b34.jpg
+2026-02-04 15:20:49,021 - INFO - Saved image: input_page4_b38.png
+2026-02-04 15:20:49,021 - INFO - Saved image: input_page4_b39.png
+2026-02-04 15:20:49,022 - INFO - Saved 8 images out of 8 total
+2026-02-04 15:20:49,023 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 15:20:49,024 - INFO - Saved AI response: ai_response_chunk_001.txt
+2026-02-04 15:20:49,025 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 15:20:49,026 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 15:20:49,027 - INFO - Saved AI summary: ai_summary.json

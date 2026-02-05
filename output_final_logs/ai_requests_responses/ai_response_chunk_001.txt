@@ -1,0 +1,110 @@
+AI Response - Chunk 1
+Timestamp: 2026-02-04T14:17:55.163005
+================================================================================
+
+[CACHED] ```json
+{
+  "classified_blocks": [
+    {
+      "block_id": "b1",
+      "tag": "title",
+      "confidence": 0.99
+    },
+    {
+      "block_id": "b2",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b3",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b4",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b5",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b6",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b7",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b8",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b9",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b10",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b11",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b12",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b13",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b14",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b15",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b16",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b17",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b18",
+      "tag": "body",
+      "confidence": 0.97
+    },
+    {
+      "block_id": "b19",
+      "tag": "body",
+      "confidence": 0.98
+    },
+    {
+      "block_id": "b20",
+      "tag": "body",
+      "confidence": 0.98
+    }
+  ]
+}
+```

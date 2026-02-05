@@ -1,0 +1,16 @@
+2026-02-04 14:04:48,985 - INFO - Log folder created: output_sample_logs
+2026-02-04 14:04:49,057 - INFO - Saved extracted text: output_sample_logs\extracted_text\sample_extracted_text.txt
+2026-02-04 14:04:49,057 - INFO - Saved text blocks JSON: output_sample_logs\extracted_text\sample_text_blocks.json
+2026-02-04 14:04:49,058 - INFO - Saved image: sample_page2_b23.jpg
+2026-02-04 14:04:49,059 - INFO - Saved image: sample_page2_b24.jpg
+2026-02-04 14:04:49,060 - INFO - Saved image: sample_page3_b31.jpg
+2026-02-04 14:04:49,061 - INFO - Saved image: sample_page3_b32.jpg
+2026-02-04 14:04:49,062 - INFO - Saved image: sample_page3_b33.jpg
+2026-02-04 14:04:49,062 - INFO - Saved image: sample_page3_b34.jpg
+2026-02-04 14:04:49,062 - INFO - Saved image: sample_page4_b38.png
+2026-02-04 14:04:49,065 - INFO - Saved image: sample_page4_b39.png
+2026-02-04 14:04:49,066 - INFO - Saved 8 images out of 8 total
+2026-02-04 14:04:49,067 - INFO - Saved AI request: ai_request_chunk_001.txt
+2026-02-04 14:04:49,071 - INFO - Saved AI request: ai_request_chunk_002.txt
+2026-02-04 14:04:49,071 - INFO - Saved AI response: ai_response_chunk_002.txt
+2026-02-04 14:04:49,071 - INFO - Saved AI summary: ai_summary.json

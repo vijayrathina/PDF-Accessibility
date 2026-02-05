@@ -1,0 +1,283 @@
+Extracted Text from: input.pdf
+Extraction Time: 2026-02-04T14:17:55.142003
+================================================================================
+
+
+--- Block 1 (ID: b1) ---
+Page: 1
+Font Size: 28.02
+Font Weight: normal
+Bounding Box: [66.0, 75.02, 422.3, 109.24]
+Text:
+Accessible PDF Demo Document
+--------------------------------------------------------------------------------
+
+--- Block 2 (ID: b2) ---
+Page: 1
+Font Size: 12.0
+Font Weight: normal
+Bounding Box: [66.0, 108.29, 544.87, 182.47]
+Text:
+This document has been created to demo tagging lists, artifacts, tables, links, and images, and is not meant to address all the requirements needed for a PDF to be compliant with WCAG 2.1 or ISO 14289-1 (PDF/UA-1).  Please independently review or seek independent counsel to review and identify the relevant requirements of accessibility standards that may apply in your use case.
+--------------------------------------------------------------------------------
+
+--- Block 3 (ID: b3) ---
+Page: 1
+Font Size: 13.01
+Font Weight: normal
+Bounding Box: [66.0, 194.39, 490.21, 229.1]
+Text:
+Lists When crea Ɵng lists, the list style in Word should be used. Below is a sample simple list.
+--------------------------------------------------------------------------------
+
+--- Block 4 (ID: b4) ---
+Page: 1
+Font Size: 12.34
+Font Weight: normal
+Bounding Box: [66.0, 234.56, 296.23, 267.11]
+Text:
+Simple List List of Canadian Provinces by Popula Ɵon (2014)
+--------------------------------------------------------------------------------
+
+--- Block 5 (ID: b5) ---
+Page: 1
+Font Size: 10.8
+Font Weight: normal
+Bounding Box: [117.84, 266.21, 172.33, 282.26]
+Text:
+1. Ontario
+--------------------------------------------------------------------------------
+
+--- Block 6 (ID: b6) ---
+Page: 1
+Font Size: 10.8
+Font Weight: normal
+Bounding Box: [117.84, 280.85, 172.99, 296.9]
+Text:
+2. Quebec
+--------------------------------------------------------------------------------
+
+--- Block 7 (ID: b7) ---
+Page: 1
+Font Size: 11.2
+Font Weight: normal
+Bounding Box: [117.84, 295.49, 215.35, 311.54]
+Text:
+3. Bri Ɵsh Columbia
+--------------------------------------------------------------------------------
+
+--- Block 8 (ID: b8) ---
+Page: 1
+Font Size: 10.8
+Font Weight: normal
+Bounding Box: [117.84, 310.13, 171.07, 326.18]
+Text:
+4. Alberta
+--------------------------------------------------------------------------------
+
+--- Block 9 (ID: b9) ---
+Page: 1
+Font Size: 10.8
+Font Weight: normal
+Bounding Box: [117.84, 324.83, 182.65, 340.88]
+Text:
+5. Manitoba
+--------------------------------------------------------------------------------
+
+--- Block 10 (ID: b10) ---
+Page: 1
+Font Size: 10.8
+Font Weight: normal
+Bounding Box: [117.84, 339.47, 203.83, 355.52]
+Text:
+6. Saskatchewan
+--------------------------------------------------------------------------------
+
+--- Block 11 (ID: b11) ---
+Page: 1
+Font Size: 11.2
+Font Weight: normal
+Bounding Box: [117.84, 354.11, 192.31, 370.16]
+Text:
+7. Nova Sco Ɵa
+--------------------------------------------------------------------------------
+
+--- Block 12 (ID: b12) ---
+Page: 1
+Font Size: 10.8
+Font Weight: normal
+Bounding Box: [117.84, 368.75, 210.07, 384.8]
+Text:
+8. New Brunswick
+--------------------------------------------------------------------------------
+
+--- Block 13 (ID: b13) ---
+Page: 1
+Font Size: 10.8
+Font Weight: normal
+Bounding Box: [117.84, 383.39, 307.51, 399.44]
+Text:
+9. Newfoundland and Labrador Prince
+--------------------------------------------------------------------------------
+
+--- Block 14 (ID: b14) ---
+Page: 1
+Font Size: 12.13
+Font Weight: normal
+Bounding Box: [66.0, 404.9, 530.11, 496.01]
+Text:
+Complex List For our purposes a complex list is one with sub-bullets or items. This example also includes mul Ɵple paragraphs within a single bullet. The tag tree will be much deeper for this type of list. This would be true whether it is a numbered list or a bulleted list. For example: Some Adobe Crea Ɵve Cloud Desktop Apps with DescripƟons
+--------------------------------------------------------------------------------
+
+--- Block 15 (ID: b15) ---
+Page: 1
+Font Size: 12.14
+Font Weight: normal
+Bounding Box: [89.94, 495.17, 527.29, 525.86]
+Text:
+• Adobe Acrobat is a so Ōware family dedicated to Adobe's Portable Document Format (PDF). There are two releases of Adobe Acrobat that support the creaƟon of PDF ﬁles:
+--------------------------------------------------------------------------------
+
+--- Block 16 (ID: b16) ---
+Page: 1
+Font Size: 11.96
+Font Weight: normal
+Bounding Box: [89.94, 524.45, 544.51, 672.32]
+Text:
+o Acrobat Pro DC Classic release o Acrobat Pro DC Con Ɵnuous Adobe Reader is an applica Ɵon that allows the reading of PDF ﬁles. • Adobe A Ōer Eﬀects is a digital moƟon graphics and composiƟng soŌware published by Adobe Systems. It is oŌen used in ﬁlm and video post -produc Ɵon. • Adobe Animate is a vector anima Ɵon soŌware used to design interacƟve animaƟons with drawing tools to publish them on mulƟple plaƞorms like Adobe Flash, Adobe AIR, HTML5 canvas, WebGL. It is the successor to Adobe Flash Professional and also includes features of Adobe Edge, which is discon Ɵnued.
+--------------------------------------------------------------------------------
+
+--- Block 17 (ID: b17) ---
+Page: 1
+Font Size: 11.89
+Font Weight: normal
+Bounding Box: [89.94, 670.91, 545.77, 760.22]
+Text:
+o Adobe Flash Builder, formerly Adobe Flex Builder, is an integrated development environment (IDE) built on the Eclipse pla ƞorm meant for developing rich Internet applicaƟons (RIAs) and cross -pla ƞorm desktop applicaƟons for the Adobe Flash plaƞorm. o Adobe Scout, a proﬁling tool for Flash SWF ﬁles. • Adobe Bridge is an organiza Ɵonal program.
+--------------------------------------------------------------------------------
+
+--- Block 18 (ID: b18) ---
+Page: 2
+Font Size: 12.08
+Font Weight: normal
+Bounding Box: [89.94, 74.09, 515.05, 134.06]
+Text:
+Its primary purpose is to link the parts of the Crea Ɵve Suite together using a format similar to the ﬁle browser found in previous versions of Adobe Photoshop. • Adobe Photoshop is a raster-graphics editor (with signiﬁcant vector graphics func Ɵonality).
+--------------------------------------------------------------------------------
+
+--- Block 19 (ID: b19) ---
+Page: 2
+Font Size: 11.95
+Font Weight: normal
+Bounding Box: [89.94, 132.71, 538.33, 178.04]
+Text:
+o Adobe Photoshop Lightroom is a photo processor and image organizer. • Adobe Premiere Pro is a real- Ɵme, Ɵmeline -based video edi Ɵng soŌware applicaƟon. Its related applica Ɵons are:
+--------------------------------------------------------------------------------
+
+--- Block 20 (ID: b20) ---
+Page: 2
+Font Size: 11.69
+Font Weight: normal
+Bounding Box: [125.94, 176.63, 538.45, 251.3]
+Text:
+o Adobe Media Encoder, a tool to output video ﬁles. o Adobe Prelude, a tool for impor Ɵng (ingesƟng), reviewing, and logging tapeless media. o Adobe SpeedGrade, a tool for performing color correc Ɵons and developing looks for Premiere projects.
+--------------------------------------------------------------------------------
+
+--- Block 21 (ID: b21) ---
+Page: 2
+Font Size: 12.37
+Font Weight: normal
+Bounding Box: [66.0, 262.73, 546.67, 531.8]
+Text:
+Ar Ɵfacts According to the PDF/UA ISO standard, content that does not represent meaningful content, or appears as a background, shall be tagged as an ar Ɵfact. Examples of such content include decoraƟve images or line spaces. Addi Ɵonally, because they are not considered real content, arƟfacts are not present in the structure tree (or in Adobe Acrobat ’s Tag Tree). One common error in a Word document is to use blank lines to create space between paragraphs instead of using paragraph spacing. This may create the desired visual eﬀect but, unless the blank line is tagged as an ar Ɵfact, it may be read by the screen reader as “blank line”. Another element that the author may decide to tag as an ar Ɵfact is an image that has a capƟon. ParƟcularly if the capƟon contains all the relevant informaƟon about the image in context in the document. Adding alt text to this image would create redundant informaƟon for the screen reader and not tagging it as an arƟfact may confuse the user as the screen reader will indicate “image” but with not associated alt text.
+--------------------------------------------------------------------------------
+
+--- Block 22 (ID: b22) ---
+Page: 2
+Font Size: 12.0
+Font Weight: normal
+Bounding Box: [66.0, 623.63, 243.43, 653.89]
+Text:
+Figure 1: My dog with his goofy grin
+--------------------------------------------------------------------------------
+
+--- Block 23 (ID: b25) ---
+Page: 3
+Font Size: 12.0
+Font Weight: normal
+Bounding Box: [66.0, 74.09, 258.79, 104.35]
+Text:
+Figure 2: A new neighbor comes to visit
+--------------------------------------------------------------------------------
+
+--- Block 24 (ID: b26) ---
+Page: 3
+Font Size: 12.67
+Font Weight: normal
+Bounding Box: [66.0, 116.27, 529.87, 194.9]
+Text:
+Tables It is possible when authoring tables in Word to indicate the column and row headers for simple tables. Depending upon the method of conversion the correct <TH> tag (table header) may be generated. However there is likely manual clean up to do for table accessibility, par Ɵcularly for more complex tables.
+--------------------------------------------------------------------------------
+
+--- Block 25 (ID: b27) ---
+Page: 3
+Font Size: 12.51
+Font Weight: normal
+Bounding Box: [66.0, 200.36, 230.53, 246.08]
+Text:
+Simple Table Vehicles Sold by Model and Color
+--------------------------------------------------------------------------------
+
+--- Block 26 (ID: b28) ---
+Page: 3
+Font Size: 12.06
+Font Weight: bold
+Bounding Box: [66.0, 244.99, 298.63, 368.96]
+Text:
+Color SUVs Sedans Trucks Ruby Red 4 4 5 Midnight Black 7 5 5 Triple Yellow 3 5 7 Complex Table Sales Results for 2015
+--------------------------------------------------------------------------------
+
+--- Block 27 (ID: b29) ---
+Page: 3
+Font Size: 10.21
+Font Weight: normal
+Bounding Box: [73.02, 368.09, 534.85, 384.14]
+Text:
+Salesperson 1 st Quarter 2015 2 nd Quarter 2015 3 rd Quarter 2015 4 th Quarter 2015 Annual
+--------------------------------------------------------------------------------
+
+--- Block 28 (ID: b30) ---
+Page: 3
+Font Size: 12.0
+Font Weight: normal
+Bounding Box: [66.0, 382.73, 524.77, 518.48]
+Text:
+Total Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec Susan 135 250 235 200 250 235 245 175 225 250 175 125 2500 Bill 175 275 250 225 235 210 200 150 200 275 250 175 2620 Jeﬀ 100 150 175 200 225 250 200 175 200 250 200 150 2275 Images Photos of Sunsets
+--------------------------------------------------------------------------------
+
+--- Block 29 (ID: b35) ---
+Page: 4
+Font Size: 12.32
+Font Weight: normal
+Bounding Box: [72.0, 98.63, 540.43, 392.0]
+Text:
+Links There are three ways in which links are indicated within a document. Using the full URL, using an abbreviated URL, and embedding the link the text of the document (preferred). Each approach presents unique challenges in making a PDF accessible to the screen reader user. Embedding the link in the text of the document is the best approach as it provides the most readable and understandable form of the link. The following sentences demonstrate three ways to add a hyperlink to a document: Embedded Hyperlink Check out our Adobe accessibility website for more informa Ɵon about accessibility at Adobe. Shortened URL For more informa Ɵon on accessibility at Adobe click on the link, . Full URL Go to htp://www.adobe.com/accessibility for more informa Ɵon Adobe accessibility. A correctly tagged link has the <Link> tag, text associated with the link, and a Link – OBJR tag (the order of the last two is irrelevant.
+--------------------------------------------------------------------------------
+
+--- Block 30 (ID: b36) ---
+Page: 4
+Font Size: 12.0
+Font Weight: normal
+Bounding Box: [108.0, 474.83, 480.37, 505.09]
+Text:
+Figure 1: Link tagged in the order of <Link> tag, link text, and Link - OBJR tag
+--------------------------------------------------------------------------------
+
+--- Block 31 (ID: b37) ---
+Page: 4
+Font Size: 12.0
+Font Weight: normal
+Bounding Box: [108.0, 591.89, 483.49, 666.56]
+Text:
+Figure 2:: Link tagged in the order of <Link> tag, Link - OBJR tag, and link text
+--------------------------------------------------------------------------------
